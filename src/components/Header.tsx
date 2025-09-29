@@ -31,7 +31,7 @@ const Header: React.FC = () => {
                 <Zap className="h-6 w-6 text-white" />
               </div>
               <div>
-                <h1 className="text-xl font-bold text-gray-900">IEEE</h1>
+                <h1 className="text-xl font-bold text-gray-900">SMVITM IEEE</h1>
                 <p className="text-xs text-blue-600 -mt-1">Student Branch</p>
               </div>
             </Link>
